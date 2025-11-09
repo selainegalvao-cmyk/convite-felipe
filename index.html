@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presente para Felipe Marques - 12 anos</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('fundo.png') no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            color: #fff;
+            text-align: center;
+        }
+        .container {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 20px;
+            margin: 50px auto;
+            max-width: 400px;
+        }
+        h2 {
+            font-size: 28px;
+        }
+        p {
+            font-size: 18px;
+            margin: 20px 0;
+        }
+        img {
+            width: 200px;
+            height: auto;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            background-color: #00c896;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Felipe Marques - 12 anos</h2>
+        <p>Se preferir presentear via Pix, deixamos a chave aqui. É só copiar ou escanear o QR Code abaixo!</p>
+        <img src="qrcode_pix.png" alt="QR Code Pix">
+        <br>
+        <button onclick="copiarPix()">Copiar código Pix</button>
+    </div>
+
+    <script>
+        function copiarPix() {
+            const codigoPix = "00020126490014BR.GOV.BCB.PIX0127marquesfelipe2013@gmail.com5204000053039865802BR5901N6001C62200516felizaniversario6304D963-felipe";
+            navigator.clipboard.writeText(codigoPix).then(function() {
+                alert('Código Pix copiado com sucesso!');
+            }, function(err) {
+                alert('Erro ao copiar o código Pix.');
+            });
+        }
+    </script>
+</body>
+</html>
